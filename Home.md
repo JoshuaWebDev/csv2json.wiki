@@ -7,3 +7,7 @@ Este programa consiste em um script php que lê uma arquivo no formato csv e o f
 ## Sintaxe
 
 `php csv2json.php <nome_do_arquivo>`
+
+## Exemplo
+
+`php csv2json.php data.csv`
